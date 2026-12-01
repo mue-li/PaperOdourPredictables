@@ -14,6 +14,7 @@ import os
 
 ##### load data
 
+bib_path = os.path.join(os.path.dirname(__file__), "Bibliography.txt")
 db_path = os.path.join(os.path.dirname(__file__), "Predictables.db")
 
 def load_master_data():
@@ -328,7 +329,7 @@ app.layout = dbc.Container(
                         html.P("Here you can see the selected substances:"),
                         dash_table.DataTable(
                             id="table-selected",
-                            columns=[{"name": c, "id": c} for c in ["Odorant", "CAS-No.", "Odour description", "RI polar", "RI semi-standard non-polar", "Fragments"]],
+                            columns=[{"name": c, "id": c} for c in ["Odorant", "CAS-No.", "RI polar", "RI semi-standard non-polar", "Fragments"]],
                             data=[],
                             filter_action="native",
                             row_selectable="multi",
@@ -594,7 +595,7 @@ def download_bib(n_clicks):
     if not n_clicks:
         return dash.no_update
 
-    return dcc.send_file("Bibliography.txt")
+    return dcc.send_file(bib_path)
 
 ##### Master table 
 @app.callback(

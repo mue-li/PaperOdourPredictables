@@ -54,6 +54,10 @@
 [54] Arey, J., Winer, A. M., Atkinson, R., Aschmann, S. M., Long, W. D., & Lynn Morrison, C. (1991). The emission of (Z)-3-hexen-1-ol, (Z)-3-hexenylacetate and other oxygenated hydrocarbons from agricultural plant species. Atmospheric Environment. Part A. General Topics, 25(5-6), 1063-1075. https://doi.org/10.1016/0960-1686(91)90148-Z
 [55] Rodrigues, C. J. C., & De Carvalho, C. C. C. R. (2022). Process Development for Benzyl Alcohol Production by Whole-Cell Biocatalysis in Stirred and Packed Bed Reactors. Microorganisms, 10(5), 966. https://doi.org/10.3390/microorganisms10050966
 [56] Theron, L., Tournayre, P., Kondjoyan, N., Abouelkaram, S., Sante-Lhoutellier, V., & Berdague, J.-L. (2010). Analysis of the volatile profile and identification of odour-active compounds in Bayonne ham. Meat Science, 85(3), 453-460. https://doi.org/10.1016/j.meatsci.2010.02.015
+[57] Schranz, M., Lorber, K., Klos, K., Kerschbaumer, J., Buettner, A. (2017). Influence of the chemical structure on the odor qualities and odor thresholds of guaiacol-derived odorants, Part 1: Alkylated, alkenylated and methoxylated derivatives. Food Chemistry, 232, 808-819. https://doi.org/10.1016/j.foodchem.2017.04.070
+[58] Siegmund, B., Derler, K., Pfannhauser, W. (2004). Chemical and sensory effects of glass and laminated carton packages on fruit juice products—Still a controversial topic. LWT - Food Science and Technology, 37(4), 481-488. https://doi.org/10.1016/j.lwt.2003.11.005
+[59] Haleva-Toledo, E., Naim, M., Zehavi, U., Rouseff, R.L. (1999). Formation of alpha-terpineol in Citrus Juices, Model and Buffer Solutions. Journal of Food Science, 64(5), 838-841. https://doi.org/10.1111/j.1365-2621.1999.tb15923.x
+
 
 
 
